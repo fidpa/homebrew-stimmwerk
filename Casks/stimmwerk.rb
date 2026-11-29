@@ -8,7 +8,7 @@
 
 cask "stimmwerk" do
   version "0.22.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "e0e767cb3c590be5dfa6d0c64de64980b825c013399cf670bf6e084c790c5445"
 
   url "https://github.com/fidpa/stimmwerk/releases/download/v#{version}/Stimmwerk-#{version}.dmg"
   name "Stimmwerk"
