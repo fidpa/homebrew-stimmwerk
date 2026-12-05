@@ -7,8 +7,8 @@
 # Assets passen (Stimmwerk-X.Y.Z.dmg), sonst bricht der Job ab.
 
 cask "stimmwerk" do
-  version "0.38.0"
-  sha256 "ed2a651ccbc033c9145de3091f2cd4df8fed7b1c54cb29b9939b8b5b9526ec2a"
+  version "0.39.0"
+  sha256 "140bb7f1b1a1e0ae992244776ea2622a2625680a2bc03c659448cab387dfb0f6"
 
   url "https://github.com/fidpa/stimmwerk/releases/download/v#{version}/Stimmwerk-#{version}.dmg"
   name "Stimmwerk"
